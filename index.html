@@ -209,6 +209,9 @@
   @media (max-width:900px){html.st .slide:not(.shot),html.st #hero{height:auto}html.st #hero .frame{height:500px}html.st .shot .frame{height:390px}html.st .words{min-height:0}html.st #say{min-height:520px}}
   html.st .real img{transform:none;transition:none}
   @media print{.r{opacity:1!important;transform:none!important}}
+  /* full pictures at every width: frame follows the 3:2 render, never crops it (Callie, 11 Dec) */
+  .shot .frame{height:auto!important;aspect-ratio:3/2;width:100%;max-width:calc(86vh * 1.5);max-width:calc(86svh * 1.5);margin:0 auto}
+  html.st .shot .frame{height:auto!important}
 </style>
 </head>
 <body>
@@ -216,7 +219,7 @@
 
 <!-- 01 hero -->
 <section class="slide" id="hero">
-  <div class="frame"><img src="img/hero.jpg" alt="Concept image: Callie on the skid of a helicopter above Lake Ontario with the Toronto skyline behind her" fetchpriority="high"><div class="shade"></div><div class="cap">Concept image</div></div>
+  <div class="frame"><img src="img/hero.jpg" alt="Concept image: Callie on the skid of a helicopter above Lake Ontario with the Toronto skyline behind her" fetchpriority="high"><div class="shade"></div></div>
   <div class="inner">
     <div class="tag fx"><i></i>A collaboration proposal for Destination Toronto</div>
     <h1><span class="splitw">Toronto,</span> <span class="it">100%.</span></h1>
@@ -237,7 +240,7 @@
     <div>
       <div class="eyebrow r">Who's asking</div>
       <h2 class="r d1">Hi, I'm <span class="it">Callie.</span></h2>
-      <p class="line r d2">I'm an extreme sports athlete with a passion for filming destinations in conditions most people never get the chance to film in.</p>
+      <p class="line r d2">An extreme sports athlete with a passion for filming destinations in conditions most people never get the chance to film in.</p>
       <div class="stats r d3">
         <div class="stat"><b><span data-count="700">700</span></b><span>Skydives</span></div>
         <div class="stat"><b><span data-count="33" data-suffix="+">33+</span></b><span>Countries</span></div>
@@ -266,7 +269,7 @@
 
 <!-- 05 to 07 three ideas -->
 <section class="slide shot" id="c1">
-  <div class="frame"><img src="img/c1.jpg" alt="Concept image: Callie in freefall with Lake Ontario and the Toronto skyline far below" loading="lazy"><div class="cover"></div><div class="cap">Concept image</div></div>
+  <div class="frame"><img src="img/c1.jpg" alt="Concept image: Callie in freefall with Lake Ontario and the Toronto skyline far below" loading="lazy"><div class="cover"></div></div>
   <div class="words">
     <div class="eyebrow r">Idea 01</div>
     <h2 class="r d1">The <span class="it">skydive.</span></h2>
@@ -275,7 +278,7 @@
 </section>
 
 <section class="slide shot" id="c2">
-  <div class="frame"><img src="img/c2.jpg" alt="Concept image: Callie leaning out in a harness high above downtown Toronto" loading="lazy"><div class="cover"></div><div class="cap">Concept image</div></div>
+  <div class="frame"><img src="img/c2.jpg" alt="Concept image: Callie leaning out in a harness high above downtown Toronto" loading="lazy"><div class="cover"></div></div>
   <div class="words">
     <div class="eyebrow r">Idea 02</div>
     <h2 class="r d1">The city's <span class="it">own thrills.</span></h2>
@@ -284,7 +287,7 @@
 </section>
 
 <section class="slide shot" id="c3">
-  <div class="frame"><img src="img/c3.jpg" alt="Concept image: Callie sitting by the lake at sunset with the Toronto skyline across the water" loading="lazy"><div class="cover"></div><div class="cap">Concept image</div></div>
+  <div class="frame"><img src="img/c3.jpg" alt="Concept image: Callie sitting by the lake at sunset with the Toronto skyline across the water" loading="lazy"><div class="cover"></div></div>
   <div class="words">
     <div class="eyebrow r">Idea 03</div>
     <h2 class="r d1">The Toronto <span class="it">film.</span></h2>
