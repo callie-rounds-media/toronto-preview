@@ -212,6 +212,9 @@
   /* full pictures at every width: frame follows the 3:2 render, never crops it (Callie, 11 Dec) */
   .shot .frame{height:min(66.667vw,88vh)!important;height:min(66.667vw,88svh)!important}
   html.st .shot .frame{height:min(66.667vw,88svh)!important}
+  #bridge{min-height:0;padding:110px 32px 40px}
+  @media (max-width:600px){#bridge{padding:72px 16px 24px}}
+  html.st #bridge{height:auto!important}
 </style>
 </head>
 <body>
@@ -268,6 +271,14 @@
 </section>
 
 <!-- 05 to 07 three ideas -->
+<section class="slide" id="bridge">
+  <div class="inner">
+    <div class="eyebrow r">The ideas</div>
+    <h2 class="r d1">Now, <span class="it">Toronto.</span></h2>
+    <p class="line r d2">I'd love to bring that same approach to Toronto and showcase it in a way your audience hasn't seen before. Here are three ideas.</p>
+  </div>
+</section>
+
 <section class="slide shot" id="c1">
   <div class="frame"><img src="img/c1.jpg" alt="Concept image: Callie in freefall with Lake Ontario and the Toronto skyline far below" loading="lazy"><div class="cover"></div></div>
   <div class="words">
