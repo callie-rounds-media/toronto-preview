@@ -112,7 +112,7 @@
   #film{background:var(--char)}
   #film .split{grid-template-columns:.8fr 1.2fr;align-items:center}
   .video{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
-  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .video iframe,.video video{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;background:#000}
   .vcap{margin-top:14px;font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
 
   /* rates */
@@ -258,8 +258,8 @@
       <p class="line r d2">I work with a team of filmmakers and aerial camera flyers, and a network of athletes and creators, so you get a produced film of your city as well as my audience.</p>
     </div>
     <div class="r d2">
-      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/NLkqJbgr8SA" title="Callie Rounds, campaign film for the Tourism Board of Jordan" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-      <p class="vcap">My campaign for the Tourism Board of Jordan</p>
+      <div class="video"><video src="video/jordan.mp4" poster="video/jordan-poster.jpg" controls playsinline preload="metadata" controlslist="nodownload" title="Past work for the Tourism Board of Jordan"></video></div>
+      <p class="vcap">Past work for the Tourism Board of Jordan</p>
     </div>
   </div>
 </section>
